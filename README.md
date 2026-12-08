@@ -3,7 +3,7 @@
 A responsive e-commerce website inspired by Amazon, built with HTML, CSS and JavaScript.
 
 ## Live Demo
-https://your-username.github.io/ayma-shop/
+https://mayankpandey60998-cpu.github.io/Ayma-Shopings-Site/
 
 ## Features
 - Product categories with "See more" product lists
@@ -23,9 +23,13 @@ https://your-username.github.io/ayma-shop/
 ## How to Run
 1. Clone the repository
    ```
-   git clone https://github.com/mayankpandey60998-cpu/ayma-shop.git
+   git clone https://github.com/mayankpandey60998-cpu/Ayma-Shopings-Site.git
    ```
-2. Open `index.html` in your browser.
+2. Go into the project folder
+   ```
+   cd Ayma-Shopings-Site
+   ```
+3. Open `index.html` in your browser.
 
 ## Future Plans
 - Backend with Node.js and a database
