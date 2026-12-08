@@ -3,7 +3,7 @@
 A responsive e-commerce website inspired by Amazon, built with HTML, CSS and JavaScript.
 
 ## Live Demo
-https://github.com/mayankpandey60998-cpu/Ayma-Shopings-Site.git
+https://mayankpandey60998-cpu.github.io/Ayma-Shopings-Site/
 
 ## Features
 - Product categories with "See more" product lists
